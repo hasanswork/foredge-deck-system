@@ -1,0 +1,28 @@
+<!-- @dsCard height=288 -->
+<link rel="stylesheet" href="../../tokens/tokens.css">
+<style>
+html,body{margin:0}
+.cv{position:relative;width:960px;height:288px;background:linear-gradient(180deg,var(--bg-top),var(--white));overflow:hidden;font-family:var(--font-sans)}
+.b5{fill:var(--blue-500)} .b6{fill:var(--blue-600)} .n9{fill:var(--navy-900)} .ch{fill:var(--chip)} .pn{fill:var(--panel)}
+.arc{fill:none;stroke:var(--white);stroke-width:6;stroke-linecap:round}
+.name{position:absolute;left:40px;bottom:64px;font-size:64px;font-weight:700;line-height:.95;color:var(--black);max-width:440px}
+.tag{position:absolute;left:40px;bottom:34px;font-size:14px;color:var(--slate);max-width:440px}
+</style>
+<div class="cv">
+<svg width="960" height="288" viewBox="0 0 960 288" aria-hidden="true">
+<!-- blocks: blue-500 / blue-600 / navy-900 tall slanted tiles (space-gap multiples), chip + panel relief tiles
+     arrangement: staggered parallelogram tiles bleeding off the top and bottom, as on the deck cover
+     pattern: wi-fi arcs (literal motif row) in white cut over the two blue tiles; the product line is wireless
+     steps: tile width 115px, gap 29px (space-gap), stagger 40px; corners square (tiles are skewed, as in the deck) -->
+<polygon class="pn" points="530,-10 645,-10 615,300 500,300"/>
+<polygon class="b5" points="674,30 789,30 759,330 644,330"/>
+<polygon class="b6" points="818,-10 933,-10 903,260 788,260"/>
+<polygon class="n9" points="962,40 1077,40 1047,330 932,330"/>
+<path class="arc" d="M690 150 a40 40 0 0 1 58 0"/><path class="arc" d="M676 132 a60 60 0 0 1 86 0"/><path class="arc" d="M662 114 a80 80 0 0 1 114 0"/>
+<circle cx="719" cy="170" r="7" fill="var(--white)"/>
+<path class="arc" d="M834 110 a40 40 0 0 1 58 0"/><path class="arc" d="M820 92 a60 60 0 0 1 86 0"/>
+<circle cx="863" cy="130" r="7" fill="var(--white)"/>
+</svg>
+<div class="name">Foredge<br>Deck System</div>
+<div class="tag">Presentation design for Foredge product, sales and ODM decks.</div>
+</div>
